@@ -1,0 +1,157 @@
+Cricket originated in south-eastern England, but its exact year of invention is unknown.
+Cricket was played in England around 1550.
+The earliest definite written reference to cricket dates to 1597 in the old calendar, or 1598 in the modern calendar.
+Cricket was originally played as a children's game before becoming popular among adults.
+There is no confirmed individual inventor of cricket.
+Cricket is a bat-and-ball sport normally played between two teams of eleven players.
+A cricket pitch is 22 yards long, equivalent to 20.12 metres.
+A wicket consists of three stumps and two bails.
+The striker is the batter facing the delivery, while the non-striker stands at the opposite end.
+A standard over contains six legal deliveries; wides and no-balls normally require additional deliveries.
+A batter scores runs by exchanging ends with the other batter or hitting boundaries.
+A boundary four is normally scored when a ball hit by the bat reaches the boundary after touching the ground.
+A boundary six is normally scored when a ball hit by the bat clears the boundary without touching the ground inside the field.
+A dot ball is a delivery from which no runs are scored.
+A maiden over is an over in which no runs are charged to the bowler.
+A century is an individual batting score of at least 100 runs in an innings.
+A half-century is an individual batting score of at least 50 runs in an innings.
+A double century means a batter has reached 200 runs in a single innings.
+A duck is a dismissal for zero runs.
+A golden duck means a batter is dismissed on the first ball they face without scoring.
+A pair in a two-innings match means a batter is dismissed for zero in both innings.
+A partnership is the runs added while two particular batters are together at the crease.
+An opening batter starts the innings; there are two opening batters.
+A middle-order batter usually enters after the opening or top-order batters.
+A finisher aims to score quickly or complete a chase in the closing overs.
+An all-rounder contributes meaningfully with both batting and bowling.
+A wicketkeeper fields behind the striker's wicket and may take catches or complete stumpings.
+A captain decides tactics such as bowling changes and field placements.
+The toss winner normally chooses whether to bat or field first.
+A bowler cannot bowl two consecutive overs in standard cricket.
+Bowled is a dismissal when a legal delivery puts down the striker's wicket, subject to the Laws of Cricket.
+Caught is a dismissal when a legal delivery touches the batter's bat or a glove holding the bat and a fielder completes a fair catch before the ball touches the ground.
+LBW stands for leg before wicket; the umpire considers where the ball pitched, where it struck the batter, and whether it would have hit the wicket, among other conditions.
+A run out can occur when a fielder fairly puts down the wicket while a batter is out of their ground, subject to the laws.
+Stumped is a dismissal when the wicketkeeper puts down the striker's wicket while the striker is out of their ground, not attempting a run, and the delivery is not a no-ball.
+Hit wicket can occur when the striker puts down their own wicket during the act of receiving a delivery or setting off for the first run, subject to the laws.
+Obstructing the field is a dismissal involving wilful obstruction or distraction under the Laws of Cricket.
+Timed out can occur when an incoming batter is not ready within the time allowed by the applicable rules.
+A wide normally adds one extra run and does not count as a legal ball of the over.
+A no-ball normally adds one extra run and does not count as a legal ball of the over.
+Byes are extras scored when a legal or otherwise qualifying delivery passes the batter without touching the bat or body and runs are taken.
+Leg byes are runs scored after the ball strikes the batter's body under the conditions specified in the Laws of Cricket.
+Extras contribute to the team's total but are not credited as runs to the batter.
+A free hit follows a no-ball in many limited-overs competitions; only certain dismissal methods are permitted on a free hit.
+A cricket innings normally ends when ten batters are dismissed, unless it ends earlier for another reason such as a successful chase or an over limit.
+A successful chase ends when the batting team reaches the winning target under the applicable scoring rules.
+A team winning while batting second is normally said to win by the number of wickets remaining.
+A team successfully defending a total in a limited-overs match wins by the difference in runs.
+A tied match occurs when the scores are equal at the conclusion of play as defined by the rules.
+A draw in Test cricket can occur when time expires without a win or a tie.
+A Test cricket match is normally scheduled over five days and allows each team two innings.
+ODI stands for One Day International; a standard ODI allows each team 50 overs.
+T20I stands for Twenty20 International; a standard T20I allows each team 20 overs.
+The first men's Test match was played in Melbourne in 1877 between Australia and England.
+The first men's One Day International took place in Melbourne in 1971 between Australia and England.
+The first men's T20 International was played in 2005 between Australia and New Zealand.
+A declaration occurs when the batting captain voluntarily ends an innings in a format that permits declarations.
+A follow-on allows a team batting first to require the opposition to bat again when the lead meets the applicable legal threshold.
+A session in a traditional Test match is a period of play separated by intervals such as lunch or tea.
+A day-night Test match uses a pink ball to improve visibility under lights.
+Red cricket balls are traditionally used in daytime Test matches, while white balls are commonly used in limited-overs international cricket.
+The powerplay is a phase of limited-overs cricket with restrictions on where fielders may stand.
+The initial powerplay in an uninterrupted standard T20 International covers the first six overs.
+Death overs are the closing overs of a limited-overs innings, often overs 16 to 20 in T20 analysis.
+Middle overs are the phase between the opening powerplay and the closing death overs; exact analytical boundaries vary.
+A Super Over is a tie-breaking procedure used in competitions whose playing conditions provide for it.
+The Duckworth-Lewis-Stern method, or DLS, adjusts limited-overs targets when playing time is lost.
+DRS stands for Decision Review System and allows eligible umpiring decisions to be reviewed using technology.
+Ball-tracking technology can help estimate the projected path of a delivery during an LBW review.
+Edge-detection technology can help determine whether the ball touched the bat during a review.
+The third umpire can use television replays to assess referred decisions under competition rules.
+The on-field umpires administer the match and make decisions under the laws and playing conditions.
+The square-leg umpire traditionally stands to the side of the striker and assists with decisions such as run outs and stumpings.
+A match referee oversees compliance with applicable international match regulations.
+Pace bowling relies primarily on speed, accuracy, movement and variation.
+Swing bowling aims to make the ball curve through the air before it reaches the batter.
+Seam bowling uses the seam and pitch interaction to produce movement after bouncing.
+Spin bowling uses rotation of the ball to create turn, drift, dip or variation in bounce.
+A yorker is a delivery aimed near the batter's feet or the base of the stumps.
+A bouncer is a short-pitched delivery that rises towards the batter after bouncing.
+A full toss reaches the batter without bouncing on the pitch.
+A slower ball is a pace bowler's variation delivered at a reduced speed to disrupt the batter's timing.
+An inswinger curves towards the batter, while an outswinger curves away from the batter.
+Reverse swing is a form of swing often associated with an older ball and suitable conditions.
+A good-length delivery pitches at a distance that can make the batter uncertain whether to move forward or back.
+A leg-break from a right-arm leg spinner typically turns from leg to off against a right-handed batter.
+An off-break from a right-arm off spinner typically turns from off to leg against a right-handed batter.
+A googly is a wrist-spin variation that turns in the opposite direction to the bowler's usual leg-break.
+An arm ball is a finger-spinner's variation that travels relatively straight or with less turn than expected.
+A carrom ball is a spin variation released using a flick of the fingers.
+A doosra is an off-spinner's variation intended to turn in the opposite direction from a conventional off-break.
+A hat-trick in cricket means a bowler takes wickets with three consecutive deliveries by that bowler, subject to statistical conventions.
+A five-wicket haul means a bowler takes at least five wickets in an innings.
+A ten-wicket match haul means a bowler takes at least ten wickets across the innings of a match.
+A cover drive is a batting shot directed through the cover region of the off side.
+A straight drive is played back along the ground towards the bowler or straight boundary.
+A pull shot is usually played against a short delivery towards the leg side.
+A hook shot is generally played against a high short-pitched delivery towards the leg side.
+A cut shot is generally played square or behind square on the off side against a short or wide ball.
+A sweep is a cross-batted shot generally played towards the leg side against spin.
+A reverse sweep changes the direction of the conventional sweep to target the off side for the batter's normal stance.
+A defensive shot is intended mainly to protect the wicket rather than score runs.
+A leave occurs when the batter chooses not to play at the delivery.
+A slip fielder stands behind the batter on the off side to catch edges.
+A gully fielder is positioned wider than the slips, generally behind square on the off side.
+Point is a fielding position approximately square of the wicket on the off side.
+Cover is a fielding area between point and mid-off on the off side.
+Mid-on is a relatively straight fielding position on the leg side.
+Mid-off is a relatively straight fielding position on the off side.
+Long-on and long-off are deep fielding positions near the straight boundary.
+Fine leg is a fielding position behind square on the leg side.
+Third man is a deep fielding position behind square on the off side.
+A batting average is total runs divided by the number of times the batter has been dismissed.
+Batting strike rate is runs scored divided by balls faced, multiplied by 100.
+Bowling economy rate is runs conceded by the bowler divided by overs bowled, using six legal balls per over.
+Bowling average is runs conceded by the bowler divided by wickets credited to the bowler.
+Bowling strike rate is legal balls bowled divided by wickets credited to the bowler.
+A score of 150/4 means the batting team has scored 150 runs and lost four wickets.
+The notation 19.4 overs represents 19 completed overs and four legal balls, not a decimal fraction.
+Required run rate is the runs still needed divided by the number of overs remaining.
+Current run rate is the team's runs scored divided by overs faced.
+Net run rate is a tournament metric based on scoring rates for and against a team, with competition-specific adjustments.
+A batter's not-out innings contributes runs to batting average but does not add a dismissal to the denominator.
+ICC stands for International Cricket Council, the international governing body of cricket.
+MCC stands for Marylebone Cricket Club, the custodian of the Laws of Cricket.
+BCCI stands for Board of Control for Cricket in India.
+The Ashes is a Test cricket series contested between England and Australia.
+The men's Cricket World Cup was first held in 1975, and the West Indies won that tournament.
+India won the men's ODI Cricket World Cup in 1983 under Kapil Dev and again in 2011 under MS Dhoni.
+India won the inaugural men's T20 World Cup in 2007 under MS Dhoni, defeating Pakistan in the final.
+India won the 2024 men's T20 World Cup under Rohit Sharma, defeating South Africa in the final.
+The first Women's Cricket World Cup was held in 1973, before the first men's Cricket World Cup.
+Sachin Tendulkar scored 100 international centuries across men's Test and ODI cricket.
+MS Dhoni was India's captain for the 2007 men's T20 World Cup, 2011 men's ODI World Cup and 2013 Champions Trophy victories.
+Virat Kohli has represented India as a top-order batter in international cricket and played for Royal Challengers Bengaluru in the IPL.
+Rohit Sharma is known for scoring 264 runs against Sri Lanka in an ODI in Kolkata in 2014.
+Jasprit Bumrah is an Indian fast bowler known for his distinctive bowling action and yorkers.
+Ravindra Jadeja is an Indian all-rounder who bats left-handed and bowls slow left-arm orthodox spin.
+Ravichandran Ashwin is an Indian off-spin bowler who has also contributed with the bat.
+Muttiah Muralitharan ended his Test career with 800 wickets for Sri Lanka.
+Brian Lara scored 400 not out for the West Indies against England in a Test match in 2004.
+Don Bradman ended his Test career with a batting average of 99.94 for Australia.
+The Indian Premier League, or IPL, is a franchise Twenty20 cricket competition that began in 2008.
+Rajasthan Royals won the inaugural IPL season in 2008 under Shane Warne.
+Chennai Super Kings, abbreviated CSK, won the IPL titles in 2010, 2011, 2018, 2021 and 2023.
+Mumbai Indians, abbreviated MI, won the IPL titles in 2013, 2015, 2017, 2019 and 2020.
+Kolkata Knight Riders, abbreviated KKR, won IPL titles in 2012, 2014 and 2024.
+Sunrisers Hyderabad, abbreviated SRH, won the IPL title in 2016.
+Gujarat Titans, abbreviated GT, won the IPL title in their debut season in 2022.
+Royal Challengers Bengaluru, abbreviated RCB, won their first IPL title in 2025 by defeating Punjab Kings in the final.
+The IPL Orange Cap recognises the tournament's leading run-scorer for a season.
+The IPL Purple Cap recognises the tournament's leading wicket-taker for a season.
+The IPL introduced its Impact Player rule in the 2023 season, allowing a nominated substitute to participate under tournament conditions.
+MA Chidambaram Stadium in Chennai is commonly known as Chepauk and is associated with Chennai Super Kings.
+Wankhede Stadium in Mumbai hosted the final of the 2011 men's ODI Cricket World Cup.
+The M. Chinnaswamy Stadium in Bengaluru is associated with Royal Challengers Bengaluru.
+Eden Gardens in Kolkata is associated with Kolkata Knight Riders.
