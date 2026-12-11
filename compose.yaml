@@ -1,0 +1,17 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    volumes:
+      - ollama_models:/root/.ollama
+    restart: unless-stopped
+  app:
+    image: ${CRICKET_IMAGE:-ghcr.io/mukeshs2024/ollama:latest}
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    ports:
+      - "127.0.0.1:8501:8501"
+    depends_on:
+      - ollama
+    restart: unless-stopped
+volumes:
+  ollama_models:
